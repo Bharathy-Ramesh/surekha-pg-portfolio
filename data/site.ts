@@ -11,7 +11,7 @@ export const SITE = {
   emailMailto: "mailto:pgsurekha2002@gmail.com",
   phoneDisplay: "8610550144",
   phoneHref: "tel:+918610550144",
-  resumePath: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/surekha%20pg_.pdf`,
+  resumePath: "/surekha%20pg_.pdf",
   resumeDownloadName: "surekha pg_.pdf",
   yearsExperience: "2 years",
   heroSummary:

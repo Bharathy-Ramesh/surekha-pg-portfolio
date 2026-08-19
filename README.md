@@ -36,15 +36,13 @@ Add files under `public/certificates/` and set `documentHref` in `data/certifica
 
 ## Live site
 
-Hosted with GitHub Pages:
+Hosted on [Vercel](https://vercel.com), deployed from:
 
-[https://bharathy-ramesh.github.io/surekha-pg-portfolio/](https://bharathy-ramesh.github.io/surekha-pg-portfolio/)
+[github.com/Bharathy-Ramesh/surekha-pg-portfolio](https://github.com/Bharathy-Ramesh/surekha-pg-portfolio)
 
-Repository: [github.com/Bharathy-Ramesh/surekha-pg-portfolio](https://github.com/Bharathy-Ramesh/surekha-pg-portfolio)
+Import that GitHub repo in Vercel (Framework Preset: **Next.js**). Set `NEXT_PUBLIC_SITE_URL` to the production URL (for example `https://surekha-pg-portfolio.vercel.app`) for Open Graph metadata.
 
-## Site URL
-
-GitHub Pages sets `NEXT_PUBLIC_SITE_URL` and `NEXT_PUBLIC_BASE_PATH` in the deploy workflow. For local development those stay unset.
+Custom domains are added in the Vercel project: **Settings → Domains**.
 
 ## Content
 
