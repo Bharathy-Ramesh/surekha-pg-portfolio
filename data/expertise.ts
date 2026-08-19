@@ -1,0 +1,57 @@
+export const expertiseAreas = [
+  {
+    id: "control-systems",
+    title: "Control Systems",
+    icon: "cpu" as const,
+    items: [
+      "DCS Application Engineering",
+      "Control Logic Development",
+      "Sequence Programming",
+      "Interlocks",
+      "Permissives",
+      "Cause & Effect",
+      "Alarm Configuration",
+      "Motor Control",
+    ],
+  },
+  {
+    id: "hmi-automation",
+    title: "HMI & Automation",
+    icon: "monitor" as const,
+    items: [
+      "AVEVA InTouch HMI",
+      "AVEVA System Platform",
+      "Operator Graphics",
+      "Signal Validation",
+      "Modbus TCP/IP",
+      "System Testing",
+      "Troubleshooting",
+    ],
+  },
+  {
+    id: "process-simulation",
+    title: "Process Simulation",
+    icon: "activity" as const,
+    items: [
+      "DYNSIM",
+      "PRO/II",
+      "Aspen Plus",
+      "OTS Development",
+      "Dynamic Simulation",
+      "Process Validation",
+    ],
+  },
+  {
+    id: "testing-commissioning",
+    title: "Testing & Commissioning",
+    icon: "clipboard" as const,
+    items: [
+      "FAT",
+      "Pre-FAT Testing",
+      "Signal Testing",
+      "System Validation",
+      "Debugging",
+      "Customer Review Support",
+    ],
+  },
+] as const;

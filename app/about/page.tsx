@@ -1,0 +1,24 @@
+import type { Metadata } from "next";
+import { AboutSection } from "@/components/AboutSection";
+import { ExpertiseSection } from "@/components/ExpertiseSection";
+import { PageHeader } from "@/components/PageHeader";
+import { SITE } from "@/data/site";
+
+export const metadata: Metadata = {
+  title: "About",
+  description: `${SITE.name} — Control Systems Engineer with ${SITE.yearsExperience} of experience in industrial automation, DCS, HMI, FAT, and process simulation.`,
+};
+
+export default function AboutPage() {
+  return (
+    <>
+      <PageHeader
+        eyebrow="Profile"
+        title="About"
+        description={`${SITE.name} is a Control Systems Engineer specializing in industrial automation, DCS, HMI, and process simulation.`}
+      />
+      <AboutSection showHeading={false} />
+      <ExpertiseSection />
+    </>
+  );
+}
