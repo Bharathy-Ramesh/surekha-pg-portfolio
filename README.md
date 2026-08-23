@@ -1,6 +1,6 @@
-# Surekha P.G. — Control Systems Engineer Portfolio
+# Surekha P G — Control Systems Engineer Portfolio
 
-Personal portfolio for industrial automation, DCS, HMI, and process simulation work.
+Personal portfolio for process automation, DCS, HMI, OTS, and process simulation work.
 
 ## Stack
 

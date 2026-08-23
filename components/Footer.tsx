@@ -40,7 +40,7 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} {SITE.name}
           </p>
-          <p className="mt-1">Control Systems • Industrial Automation</p>
+          <p className="mt-1">Control Systems • Process Automation</p>
           <Link href="/contact" className="mt-2 inline-block text-white/80 hover:text-white">
             Get in touch
           </Link>

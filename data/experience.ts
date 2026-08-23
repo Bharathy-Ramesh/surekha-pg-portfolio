@@ -6,30 +6,25 @@ export const experience = {
   groups: [
     {
       title: "Control System & Project Engineering",
-      projectSlug: "green-bay-packaging",
-      items: ["Green Bay Packaging"],
-    },
-    {
-      title: "General Automation Engineering",
-      projectSlug: null,
       items: [
-        "Control Logic Development",
-        "Sequence Programming",
-        "Interlocks",
-        "Cause & Effect",
-        "Alarm Configuration",
-        "FAT & Testing",
+        {
+          label: "Green Bay Packaging Project",
+          projectSlug: "green-bay-packaging",
+        },
+        {
+          label: "Tilenga Upstream",
+          projectSlug: "tilenga",
+        },
       ],
     },
     {
-      title: "HMI / Automation Engineering",
-      projectSlug: "tilenga",
-      items: ["Tilenga"],
-    },
-    {
       title: "Process Simulation Engineering",
-      projectSlug: "haradh",
-      items: ["Haradh"],
+      items: [
+        {
+          label: "Haradh",
+          projectSlug: "haradh",
+        },
+      ],
     },
   ],
 } as const;

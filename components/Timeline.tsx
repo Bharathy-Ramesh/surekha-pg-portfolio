@@ -35,17 +35,13 @@ export function Timeline() {
           <h4 className="text-base font-semibold text-navy">{group.title}</h4>
           <ul className="mt-2 space-y-1">
             {group.items.map((item) => (
-              <li key={item} className="text-sm text-muted">
-                {group.projectSlug ? (
-                  <Link
-                    href={`/projects/${group.projectSlug}`}
-                    className="text-blue hover:text-blue-bright"
-                  >
-                    {item}
-                  </Link>
-                ) : (
-                  item
-                )}
+              <li key={item.label} className="text-sm text-muted">
+                <Link
+                  href={`/projects/${item.projectSlug}`}
+                  className="text-blue hover:text-blue-bright"
+                >
+                  {item.label}
+                </Link>
               </li>
             ))}
           </ul>

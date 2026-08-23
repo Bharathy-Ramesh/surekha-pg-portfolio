@@ -6,7 +6,7 @@ import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `${SITE.name} — Control Systems Engineer with ${SITE.yearsExperience} of experience in industrial automation, DCS, HMI, FAT, and process simulation.`,
+  description: `${SITE.name} — Control Systems Engineer with ${SITE.yearsExperience} of experience in process automation, Foxboro DCS, HMI, FAT, OTS, and process simulation.`,
 };
 
 export default function AboutPage() {
@@ -15,7 +15,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="Profile"
         title="About"
-        description={`${SITE.name} is a Control Systems Engineer specializing in industrial automation, DCS, HMI, and process simulation.`}
+        description={`${SITE.name} is a Control Systems Engineer specializing in process automation, Foxboro DCS, HMI, OTS, and process simulation.`}
       />
       <AboutSection showHeading={false} />
       <ExpertiseSection />

@@ -1,9 +1,11 @@
 export const SITE = {
-  name: "Surekha P.G.",
-  nameDisplay: "SUREKHA P.G.",
+  name: "Surekha P G",
+  nameDisplay: "SUREKHA P G",
   title: "Control Systems Engineer",
-  positioning: "Industrial Automation | DCS | HMI | Process Simulation",
-  positioningDot: "Industrial Automation • DCS • HMI • Process Simulation",
+  positioning:
+    "Process Automation | Foxboro DCS Engineer | OTS Engineer | Process Simulation",
+  positioningDot:
+    "Process Automation • Foxboro DCS Engineer • OTS Engineer • Process Simulation",
   location: "Chennai, Tamil Nadu",
   linkedinLabel: "linkedin.com/in/surekha-p-g73371a428",
   linkedinUrl: "https://www.linkedin.com/in/surekha-p-g73371a428",
@@ -15,10 +17,10 @@ export const SITE = {
   resumeDownloadName: "surekha pg_.pdf",
   yearsExperience: "2 years",
   heroSummary:
-    "Control Systems Engineer with experience in industrial automation, DCS engineering, HMI development, Factory Acceptance Testing, and process simulation for industrial and Oil & Gas projects.",
-  seoTitle: "Surekha P.G. | Control Systems Engineer",
+    "Process Automation Engineer specializing in Foxboro DCS application engineering, HMI development, Factory Acceptance Testing, and Operator Training Simulator work for industrial and Oil & Gas projects.",
+  seoTitle: "Surekha P G | Control Systems Engineer",
   seoDescription:
-    "Control Systems Engineer specializing in Industrial Automation, Foxboro DCS, AVEVA System Platform, HMI, and Process Simulation.",
+    "Control Systems Engineer specializing in Process Automation, Foxboro DCS, AVEVA System Platform, HMI, OTS, and Process Simulation.",
 } as const;
 
 export const NAV_LINKS = [
@@ -33,8 +35,6 @@ export const NAV_LINKS = [
 export const TECH_STRIP = [
   "Foxboro DCS",
   "AVEVA System Platform",
-  "AVEVA InTouch",
-  "Triconex",
   "DYNSIM",
-  "Modbus TCP",
+  "AVEVA InTouch HMI",
 ] as const;

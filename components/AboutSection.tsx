@@ -3,26 +3,26 @@ import { FadeIn } from "@/components/FadeIn";
 import { SectionHeading } from "@/components/SectionHeading";
 import { SITE } from "@/data/site";
 
+const aboutLead = `${SITE.name} is a Control Systems Engineer with ${SITE.yearsExperience} of hands-on experience in process automation — spanning Foxboro DCS application engineering, HMI development, Factory Acceptance Testing, and Operator Training Simulator delivery for industrial and Oil & Gas projects.`;
+
 const experienceItems = [
-  "Foxboro DCS",
+  "Foxboro DCS application engineering",
   "AVEVA System Platform",
   "AVEVA InTouch HMI",
+  "Control logic & sequence development",
+  "Alarm configuration & software loop testing",
   "Modbus TCP communication",
-  "Control logic development",
-  "Signal validation",
-  "Troubleshooting",
-  "System testing",
-  "Operator Training Simulator development",
-  "DYNSIM",
-  "PRO/II",
+  "Signal validation & system testing",
+  "FAT preparation and troubleshooting",
+  "Operator Training Simulator (OTS) development",
+  "DYNSIM dynamic process simulation",
 ];
 
 const understandingItems = [
-  "Process control philosophies",
-  "PFDs",
-  "P&IDs",
-  "Heat & Mass Balance",
-  "Multidisciplinary engineering execution",
+  "Process control philosophies and safe operating envelopes",
+  "PFDs, P&IDs, and heat & mass balance interpretation",
+  "System integration diagrams and multidisciplinary execution",
+  "From control narrative to tested, customer-ready logic",
 ];
 
 export function AboutSection({ showHeading = true }: { showHeading?: boolean }) {
@@ -31,16 +31,12 @@ export function AboutSection({ showHeading = true }: { showHeading?: boolean }) 
       <Container>
         {showHeading ? (
           <SectionHeading
-          eyebrow="Profile"
-          title="About"
-          description={`${SITE.name} is a Control Systems Engineer with ${SITE.yearsExperience} of experience in Industrial Automation, DCS Engineering, HMI Development, Factory Acceptance Testing, and Oil & Gas projects.`}
-        />
+            eyebrow="Profile"
+            title="About"
+            description={aboutLead}
+          />
         ) : (
-          <p className="max-w-2xl text-base leading-7 text-muted">
-            {SITE.name} is a Control Systems Engineer with {SITE.yearsExperience} of
-            experience in Industrial Automation, DCS Engineering, HMI Development,
-            Factory Acceptance Testing, and Oil & Gas projects.
-          </p>
+          <p className="max-w-2xl text-base leading-7 text-muted">{aboutLead}</p>
         )}
         <div className={`${showHeading ? "mt-10" : "mt-8"} grid gap-6 lg:grid-cols-2`}>
           <FadeIn>
